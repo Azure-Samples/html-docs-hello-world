@@ -1,0 +1,118 @@
+/* Importando uma fonte moderna e limpa */
+@import url('https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;600;700&family=Inter:wght@400;600;700&display=swap');
+
+:root {
+  --azure-blue: #0078d4;
+  --azure-dark: #004578;
+  --azure-light: #e6f2fa;
+  --bg-page: #f3f6f9;
+  --text-main: #24292f;
+  --text-muted: #57606a;
+  --card-bg: #ffffff;
+}
+
+/* Reset e configurações gerais */
+body {
+  font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Estilização do Cabeçalho (Navbar Wrapper) */
+.navbar-wrapper {
+  background: linear-gradient(135deg, var(--azure-dark) 0%, var(--azure-blue) 100%);
+  color: #ffffff;
+  padding: 45px 0 35px;
+  margin-bottom: 45px;
+  box-shadow: 0 4px 12px rgba(0, 120, 212, 0.15);
+}
+
+.navbar-wrapper h1 {
+  font-size: 2.1rem;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: -0.5px;
+}
+
+.navbar-wrapper hr {
+  border: 0;
+  height: 3px;
+  width: 70px;
+  background-color: #50e6ff; /* Ciano vibrante característico do Azure */
+  margin: 18px 0 0 0;
+  border-radius: 2px;
+}
+
+/* Container e Grid */
+.container {
+  max-width: 1080px;
+}
+
+/* Estilização do Card de Conteúdo (.col-sm-6) */
+.row > div[class*="col-"] {
+  background-color: var(--card-bg);
+  border-radius: 12px;
+  padding: 32px;
+  margin-bottom: 30px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.row > div[class*="col-"]:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 120, 212, 0.12);
+}
+
+/* Imagem */
+.img-rectangle {
+  height: 110px;
+  width: auto;
+  object-fit: contain;
+  margin-bottom: 22px;
+  padding: 12px;
+  background-color: var(--azure-light);
+  border-radius: 10px;
+  transition: transform 0.25s ease;
+}
+
+.row > div[class*="col-"]:hover .img-rectangle {
+  transform: scale(1.03);
+}
+
+/* Títulos e Parágrafos dentro do Card */
+h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--azure-dark);
+  margin-top: 0;
+  margin-bottom: 14px;
+}
+
+p {
+  font-size: 1rem;
+  color: var(--text-muted);
+  margin-bottom: 0;
+}
+
+/* Ajustes para telas menores (Celulares) */
+@media (max-width: 768px) {
+  .navbar-wrapper {
+    padding: 30px 15px;
+    margin-bottom: 30px;
+  }
+
+  .navbar-wrapper h1 {
+    font-size: 1.6rem;
+  }
+
+  .row > div[class*="col-"] {
+    padding: 24px;
+    margin-left: 15px;
+    margin-right: 15px;
+  }
+}
